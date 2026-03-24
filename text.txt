@@ -1,0 +1,32 @@
+import requests
+import time
+
+# === CONFIG (EARLY SETTINGS) ===
+CHAIN = "solana"
+MIN_LIQUIDITY = 12000
+MIN_VOLUME = 20000
+MIN_TXNS = 15
+SCAN_INTERVAL = 20
+
+BOT_TOKEN = "8626562550:AAFxwJJk_6FLZLxF2x6Vcx4FUTAxUtC2VlI"
+CHAT_ID = "8021026264"
+
+sent = set()
+
+
+# === FETCH DATA ===
+def fetch_pairs():
+
+
+# === EARLY MOMENTUM FILTER ===
+def is_good(pair):
+
+
+# === SEND TELEGRAM ===
+def send(msg):
+
+
+# === MAIN LOOP ===
+print("🚀 Early Scanner Running...")
+
+while True:
